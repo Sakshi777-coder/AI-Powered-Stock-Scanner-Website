@@ -1,0 +1,9 @@
+D:\projects\fastapi_auth_clean>venv\Scripts\activate
+
+python -m pip install apscheduler
+
+uvicorn app.main:app --reload
+
+cd frontend
+
+npm run dev    
